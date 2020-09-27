@@ -1,5 +1,7 @@
 # CO452 Programming Concepts
-This wiki contains **all** the evidence for the first assessment for module CO452.  Some of the evidence may be in the form of links to other pages.
+## Assessment Final Date: Monday 9th November @ 14:00
+This wiki contains **all** the evidence for the first assessment for module CO452.  
+Some of the evidence may be in the form of links to other pages.
    
 | Full Name | Student ID | Course |
 |-----------|------------|--------|
